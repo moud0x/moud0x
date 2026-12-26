@@ -1,3 +1,7 @@
+Mahmoud Sharif — aspiring .NET backend developer, open to remote opportunities.
+
+[LinkedIn](https://www.linkedin.com/in/moudsharif) · [X](https://x.com/moud0x) · [YouTube](https://www.youtube.com/@moud_0x)
+
 ## Engineering Focus
 
 My focus is on C++ and the foundations of software engineering: program structure, data representation, problem solving, and how components work together as systems grow.
@@ -7,6 +11,7 @@ My focus is on C++ and the foundations of software engineering: program structur
     <td width="50%" valign="top">
       <strong>Programming</strong><br />
       C++ · Object-Oriented Programming<br />
+      C# · .NET<br />
       STL · Templates
     </td>
     <td width="50%" valign="top">
