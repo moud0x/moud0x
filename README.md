@@ -1,8 +1,3 @@
-<!-- Profile identity banner -->
-<p align="center">
-  <img src="identity.svg" alt="Mahmoud Sharif — Software Engineering, C++" width="100%" />
-</p>
-
 ## Engineering Focus
 
 My focus is on C++ and the foundations of software engineering: program structure, data representation, problem solving, and how components work together as systems grow.
