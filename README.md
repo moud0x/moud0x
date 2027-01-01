@@ -1,6 +1,6 @@
-Mahmoud Sharif — aspiring .NET backend developer, open to remote opportunities.
+Mahmoud Sharif — C++ & C# developer building toward .NET backend.
 
-[LinkedIn](https://www.linkedin.com/in/moudsharif) · [X](https://x.com/moud0x) · [YouTube](https://www.youtube.com/@moud_0x)
+[LinkedIn](https://www.linkedin.com/in/moudsharif) · [YouTube](https://www.youtube.com/@moud_0x)
 
 ## Engineering Focus
 
