@@ -1,6 +1,6 @@
 Mahmoud Sharif — C++ & C# developer building toward .NET backend.
 
-[LinkedIn](https://www.linkedin.com/in/moudsharif) · [YouTube](https://www.youtube.com/@moud_0x)
+[LinkedIn](https://www.linkedin.com/in/moud0x/) · [YouTube](https://www.youtube.com/@moud_0x)
 
 ## Engineering Focus
 
